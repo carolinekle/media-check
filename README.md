@@ -72,11 +72,3 @@ streamlit run app.py
 
 ---
 
-## Background
-
-I'm a digital producer and Columbia CS student with a background in journalism.
-This project grew out of a specific frustration: watching how language choices in
-news coverage shape reader perception in ways that standard content moderation
-tools aren't built to catch. The goal is to build something that reflects how
-manipulation actually works in professional media contexts — not just on social
-platforms.
